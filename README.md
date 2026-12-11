@@ -29,8 +29,8 @@ built for payments and stablecoins:
 
 ## Live demo
 
-- Web app: _(deployed URL in SUBMISSION.md)_
-- Contract (testnet): _(contract id in SUBMISSION.md)_
+- Web app: https://orbitcircle.pages.dev
+- Contract (testnet): CDD44LG3LCOF5U2DG7OHRX653IKIJS6ZALCAY5PN437T22FK2ICOLO6K
 - One click in the web app creates four Friendbot-funded wallets and runs a
   complete 4-round circle in real testnet XLM, with every transaction linked
   to stellar.expert.
