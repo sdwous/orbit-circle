@@ -27,9 +27,9 @@ OrbitCircle moves that trust into a Soroban smart contract on Stellar:
 - Contract tests: 4/4 passing (full rotation pays everyone once; defaulter cannot block payout and loses reputation; guards; leave/cancel before start).
 
 ## Links to fill at submit time
-- GitHub repo: <push this folder to a public repo first>
-- Demo URL: https://orbit-circle.pages.dev (deployed + verified 11 Dec 2026)
-- Demo video: <record per VIDEO-PLAN.md, AI voiceover, ≤3 min>
+- GitHub repo: https://github.com/sdwous/orbit-circle (public, pushed 11 Dec 2026)
+- Demo URL: https://orbit-circle.pages.dev (verified 200) · mirror https://sdwous.github.io/orbit-circle/ (verified 200)
+- Demo video: https://github.com/sdwous/orbit-circle/releases/download/v1.0-demo/orbitcircle-demo-hd.mp4 (65s, 1920x1080, 13.8 Mbps; release page https://github.com/sdwous/orbit-circle/releases/tag/v1.0-demo)
 
 ## Tech
 Rust + soroban-sdk 25 (contract, 30 KB WASM), @stellar/stellar-sdk 17.5 (demo script + web app), vanilla JS static frontend, Friendbot testnet wallets.
@@ -38,8 +38,8 @@ Rust + soroban-sdk 25 (contract, 30 KB WASM), @stellar/stellar-sdk 17.5 (demo sc
 Bid-based payout order (chit-fund auction mode) · USDC circles with anchor on/off-ramp · reputation-gated circles · passkey mobile PWA.
 
 ## Remaining steps (blockers, exact)
-1. Push repo public (GitHub @sdwous) — needs user approval for public push.
-2. Deploy web/ static + fill demo URL above.
-3. Record demo video per VIDEO-PLAN.md + upload (YouTube) — needs approval.
+1. DONE 11 Dec: repo public https://github.com/sdwous/orbit-circle
+2. DONE: demo https://orbit-circle.pages.dev + mirror https://sdwous.github.io/orbit-circle/ (both 200)
+3. DONE: HD video rendered + uploaded as GitHub release asset (link above). YouTube unlisted optional upgrade via browser.
 4. DoraHacks: login/register at the hackathon page (site is behind AWS WAF from the VM; cannot be done via curl), create BUIDL with the text above, attach repo/demo/video links, submit before 29 Dec 2026 20:00 UTC.
 5. KYC/vermuk only if prize claim requires it (per user: later).
