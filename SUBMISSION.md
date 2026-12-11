@@ -28,7 +28,7 @@ OrbitCircle moves that trust into a Soroban smart contract on Stellar:
 
 ## Links to fill at submit time
 - GitHub repo: <push this folder to a public repo first>
-- Demo URL: https://orbitcircle.pages.dev (deployed + verified 11 Dec 2026)
+- Demo URL: https://orbit-circle.pages.dev (deployed + verified 11 Dec 2026)
 - Demo video: <record per VIDEO-PLAN.md, AI voiceover, ≤3 min>
 
 ## Tech
