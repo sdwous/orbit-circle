@@ -1,0 +1,61 @@
+{
+  "contractId": "CDD44LG3LCOF5U2DG7OHRX653IKIJS6ZALCAY5PN437T22FK2ICOLO6K",
+  "circleId": 1,
+  "members": [
+    {
+      "name": "Sari (host)",
+      "publicKey": "GCAIXQUUACVXX5PHHOOWQAPTSRSITKDT3QKB46ETRPJUPCQQBJHWOWEI"
+    },
+    {
+      "name": "Budi",
+      "publicKey": "GDABIEC6NXEQLXH7ATXXFVQMIHX3TPPMBHFANSM73UCQY2KZYH5VKH4G"
+    },
+    {
+      "name": "Citra",
+      "publicKey": "GAW2V4VFMILVP4HZ2KNZLQCZJNCL7K6K62CKR3IK4YCVGNTWK3CJOH7W"
+    },
+    {
+      "name": "Dedi",
+      "publicKey": "GCWAGVVWC36PGBDERNDL6HKOYV5WQYT4FQXQE56P6HDRJAR6XN4S3BRR"
+    }
+  ],
+  "log": [
+    "Sari (host): GCAIXQUUACVXX5PHHOOWQAPTSRSITKDT3QKB46ETRPJUPCQQBJHWOWEI",
+    "Budi: GDABIEC6NXEQLXH7ATXXFVQMIHX3TPPMBHFANSM73UCQY2KZYH5VKH4G",
+    "Citra: GAW2V4VFMILVP4HZ2KNZLQCZJNCL7K6K62CKR3IK4YCVGNTWK3CJOH7W",
+    "Dedi: GCWAGVVWC36PGBDERNDL6HKOYV5WQYT4FQXQE56P6HDRJAR6XN4S3BRR",
+    "wasm uploaded: 80390cac3d9e856ef9766439fe9328ef47ba76f7e82995ddebb36d25bf6a77a5",
+    "contract deployed: CDD44LG3LCOF5U2DG7OHRX653IKIJS6ZALCAY5PN437T22FK2ICOLO6K (tx 7b3ffa10092e6f91a3d3252cc1807a6e340aab496cdca8b2a6c8879a2bc57cb4)",
+    "CONTRACT_ID=CDD44LG3LCOF5U2DG7OHRX653IKIJS6ZALCAY5PN437T22FK2ICOLO6K",
+    "circle #1 created, 10 XLM/round (tx 5860d2039315ed9f22254e5aca41168f3d23e6f5d45ab7a1acc3e669435cd9ef)",
+    "Budi joined slot 2 (tx d06bd9e21b36508314abc8de2da996384e8d425cca97a1e357b9fbded116d736)",
+    "Citra joined slot 3 (tx 2f330ecda0ea566a0e1342ada2ef52eaa8d622a087c3ea14065cb597a4e55aaa)",
+    "Dedi joined slot 4 (tx 3b1eabb3cb77390cc7cd58bddd8e1a74fcc9623cb386d7dbabb99f97553e6154)",
+    "circle started (tx bd8cfb42d945634bb1fc419447cf27bb20ce8bf1e633fb0e1e66ec05971a5057)",
+    "round 1: Sari (host) contributed 10 XLM (tx 6410751e0ac4933821cd02b5db640b55c02a539ed8205b3c91f0bb08ef421c8d)",
+    "round 1: Budi contributed 10 XLM (tx 266581a5bcb8fa51f76033c7042fc10c0a30b99efb2f162ea8aadee9227f6280)",
+    "round 1: Citra contributed 10 XLM (tx 81ef859ddaa5c3f7b6d512e424e536f43ebdaca6151b495ee2f77d9f3e5fd882)",
+    "round 1: Dedi contributed 10 XLM (tx 421ca90fd58a703bda560dff70939d87e1811dd745dfab61c378538ff3bd6c83)",
+    "round 1: pot 40 XLM paid to Sari (host)",
+    "round 2: Sari (host) contributed 10 XLM (tx b0e897c9e3aad348f9a3588416d707fb0ee964806541ee527cf3fdaa00950a45)",
+    "round 2: Budi contributed 10 XLM (tx 478d1543c28b5e279a9a8668e20a5247a63e7e79b647fba7fad788d733e6b93e)",
+    "round 2: Citra contributed 10 XLM (tx 3610091c00fc3a3a0c7f14a00053c4072578ea75e85521594b67e6242445b38c)",
+    "round 2: Dedi contributed 10 XLM (tx 7481971d59b22d7b848d0096513aa728f5c52186277ed2d9bbad68ad89aa255c)",
+    "round 2: pot 40 XLM paid to Budi",
+    "round 3: Sari (host) contributed 10 XLM (tx 1b18fd448a5c81a68cf603ac95f43e5b454231e155a8ff1c371080198b65b70c)",
+    "round 3: Budi contributed 10 XLM (tx b38ad012ed23c741f518b7aeaf69e7c18e37c5d7d2c6e60cec3c5bde941b22f6)",
+    "round 3: Citra contributed 10 XLM (tx 0a0ce676141c13bce890bb10733875607b9d4624fd63c808726d3cc11dfd0900)",
+    "round 3: Dedi contributed 10 XLM (tx 724fa71675b40bf3b9bcd7b6dac2cd45e7fadcf2fc2535f7157286f8b5983cea)",
+    "round 3: pot 40 XLM paid to Citra",
+    "round 4: Sari (host) contributed 10 XLM (tx a73a1f370b816bd476060b349dee2b2e0c87d2f2269042fe6b0f81ab2bb2f8fc)",
+    "round 4: Budi contributed 10 XLM (tx ba360b00f257a2d87cfc7d5d52edc9850fe7f28571f882eb433a4288073057c1)",
+    "round 4: Citra contributed 10 XLM (tx be927c9b9c19ad550ce47eca98c32ef1bc1bfd78609cd96ecf57a22c08a9e587)",
+    "round 4: Dedi contributed 10 XLM (tx 4f35bca356f7654ba100d40c9e22134b0de0c94a28f0bd316eaa677b5bafb601)",
+    "round 4: pot 40 XLM paid to Dedi",
+    "final phase: [\"Completed\"] pot=0",
+    "Sari (host) reputation: score=925 on_time=4 missed=0 completed=1",
+    "Budi reputation: score=925 on_time=4 missed=0 completed=1",
+    "Citra reputation: score=925 on_time=4 missed=0 completed=1",
+    "Dedi reputation: score=925 on_time=4 missed=0 completed=1"
+  ]
+}
